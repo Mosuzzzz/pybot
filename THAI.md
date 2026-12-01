@@ -26,7 +26,7 @@ a tuple of recognized phrases and one reply. Add a test to
 Run the focused tests:
 
 ```sh
-python -m unittest tests.test_thai
+python -m unittest discover -s tests -p 'test_thai.py'
 ```
 
 Run the full command-line test suite:
